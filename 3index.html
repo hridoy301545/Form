@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Booking & Rules</title>
+    <style>
+        :root { --primary-red: #c62828; --primary-green: #2e7d32; --bg-gray: #fdfdfd; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #eceff1; padding: 10px; color: #333; margin: 0; }
+        .form-card { width: 100%; max-width: 700px; background: #fff; margin: 0 auto; border-radius: 15px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+        .header { background: #37474f; color: white; padding: 25px; text-align: center; }
+        .section { padding: 20px; border-bottom: 1px solid #eee; }
+        h3 { color: #37474f; border-left: 5px solid var(--primary-green); padding-left: 10px; margin-bottom: 20px; }
+        
+        .rules-list { padding-left: 20px; font-size: 14px; list-style-type: disc; }
+        .rules-list li { margin-bottom: 12px; }
+        .urgent-rule { color: var(--primary-red); font-weight: bold; background: #ffebee; padding: 10px; border-radius: 5px; border-left: 4px solid var(--primary-red); list-style: none; margin-left: -20px; }
+        .friendship-rule { background: #e8f5e9; padding: 10px; border-radius: 5px; border-left: 4px solid var(--primary-green); font-weight: 500; list-style: none; margin-left: -20px; }
+
+        .payment-box { background: #e3f2fd; border: 1px solid #2196f3; padding: 15px; border-radius: 10px; text-align: center; margin-bottom: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 14px; }
+        input[type="text"], input[type="tel"], select { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; background: #fafafa; font-size: 16px; }
+        
+        .optional-label { font-size: 12px; color: #777; font-weight: normal; }
+        .checkbox-item { display: flex; align-items: flex-start; gap: 10px; margin-top: 20px; cursor: pointer; background: #fffde7; padding: 15px; border-radius: 8px; border: 1px solid #fff9c4; }
+        .checkbox-item input { width: 25px; height: 25px; cursor: pointer; }
+
+        button { width: 100%; padding: 18px; background: var(--primary-green); color: white; border: none; border-radius: 10px; font-size: 18px; font-weight: bold; cursor: pointer; transition: 0.3s; margin-top: 20px; }
+        button:disabled { background: #bdc3c7; cursor: not-allowed; }
+    </style>
+</head>
+<body>
+
+<div class="form-card">
+    <div class="header">
+        <h2>নিবন্ধন ও চূড়ান্ত শর্তাবলী</h2>
+        <p>শ্রীমঙ্গল ভ্রমণ ২০২৬</p>
+    </div>
+
+    <div class="section">
+        <h3>📜 বিস্তারিত ভ্রমণ বিধিমালা ও শর্তাবলী</h3>
+        <ul class="rules-list">
+            <li class="urgent-rule">🚫 মাদকদ্রব্য: যেকোনো প্রকার মাদক বা নেশাজাতীয় দ্রব্য বহন বা সেবন সম্পূর্ণ নিষিদ্ধ। অমান্য করলে তাৎক্ষণিক বহিষ্কার।</li>
+            <li class="urgent-rule">⚠️ ব্যক্তিগত ঝুঁকি: নিজের অসতর্কতার কারণে কোনো দুর্ঘটনা ঘটলে তার দায়ভার আয়োজক বহন করবে না।</li>
+            <li>🏠 পারিবারিক অনুমতি নিয়ে এবং স্মার্ট প্যাকিং করে ট্যুরে আসতে হবে।</li>
+            <li>📞 <b>জরুরি যোগাযোগ:</b> নিরাপত্তার স্বার্থে ট্যুরে থাকা আপনার অন্তত একজন বন্ধুর মোবাইল নম্বর অবশ্যই পরিবারকে দিয়ে আসতে হবে।</li>
+            <li>🤝 ঐক্যবদ্ধ সিদ্ধান্ত: সবার আলোচনার ভিত্তিতে সব পদক্ষেপ নেওয়া হবে।</li>
+            <li>💰 ট্যুর ফি: ৩৫০০/- টাকা (যাতায়াত, রিসোর্ট, জিপ ভাড়া ও খাবার)। ব্যক্তিগত খরচ নিজ দায়িত্ব।</li>
+            <li>🥗 <b>খাবার ব্যবস্থাপনা:</b> সবার জন্য খাবারের নির্দিষ্ট মেনু ও বাজেট থাকবে। কারো স্বাস্থ্যগত সমস্যা থাকলে নির্ধারিত বাজেটের মধ্যে অন্য খাবার নিতে পারবেন, তবে দাম বেশি হলে বাড়তি টাকা নিজেকে দিতে হবে।</li>
+            <li>🚶 <b>ঐক্যবদ্ধ সিদ্ধান্ত:</b> ট্যুরে নিজের ইচ্ছামতো একা কোথাও যাওয়া বা আলাদা কিছু করা যাবে না; গ্রুপের সবার সাথে থাকতে হবে।</li>
+<li>🎒 <b>ব্যক্তিগত ব্যাগ:</b> নিজের প্রয়োজনীয় জিনিসের জন্য একটি আলাদা ব্যাগ সাথে রাখুন, যাতে আপনার মালামালের জন্য অন্য কারো সমস্যা না হয়।</li>
+<li>💊 <b>প্রয়োজনীয় ওষুধ:</b> শারীরিক সমস্যা বা অ্যালার্জি থাকলে এবং সাধারণ অসুস্থতার জন্য নিজের প্রয়োজনীয় ওষুধ অবশ্যই সাথে রাখবেন।</li>
+            <li class="friendship-rule">💶 জরুরি ব্যাকআপ: অন্তত ৫০০/- টাকা অতিরিক্ত ক্যাশ সাথে রাখবেন।</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="payment-box">
+            <p style="margin:0; font-weight:bold; color:#0d47a1;">💰 পেমেন্ট নম্বর (Personal):</p>
+            <p style="margin:5px 0; font-size:18px; font-weight:bold;">বিকাশ / নগদ: 01836763617</p>
+            <p style="margin:0; font-size:12px;">(অনলাইনে পেমেন্ট করলে নিচের পেমেন্টে তথ্য দিন, নতুবা খালি রাখুন)</p>
+        </div>
+		<div style="background: #fdf2f2; border: 1.5px solid #d32f2f; padding: 15px; border-radius: 12px; margin-bottom: 20px; font-family: 'Segoe UI', Arial, sans-serif;">
+    <p style="margin: 0; color: #d32f2f; font-weight: bold; font-size: 16px;">⚠️ দোস্ত, একটু খেয়াল করো:</p>
+    <p style="margin: 8px 0; color: #444; font-size: 14px; line-height: 1.5;">
+        ট্যুরের এখনো অনেক দিন বাকি। তাই পরিস্থিতি বুঝে যদি ট্যুর ডেট, রিসোর্ট বা ঘোরার প্ল্যানে কোনো চেঞ্জ আসে, তবে আমরা <b>সব বন্ধুরা মিলে আলোচনা করেই সিদ্ধান্ত নেবো</b>। যেহেতু গ্রুপের ভালোর জন্যই এমনটা করা হতে পারে, তাই ওই মুহূর্তে সবার মতামতের ভিত্তিতে নেওয়া যেকোনো পরিবর্তন আমাদের সবাইকে মেনে নিতে হবে।
+    </p>
+
+    <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer; background: #fff; padding: 10px; border-radius: 8px; border: 1px solid #ffcdd2; margin-top: 10px;">
+        <input type="checkbox" id="termsAgree" style="width: 20px; height: 20px; cursor: pointer;" onchange="checkBoth()">
+        <span style="font-size: 13px; color: #333; font-weight: 500;">আমি একমত এবং সবার সাথে আলোচনা করে নেওয়া যেকোনো পরিবর্তন মেনে নেবো।</span>
+    </label>
+</div>
+
+<script>
+    function checkBoth() {
+        const agree1 = document.getElementById('finalAgree'); 
+        const agree2 = document.getElementById('termsAgree'); 
+        const submitBtn = document.getElementById('submitBtn');
+        
+        if(agree1 && agree2 && submitBtn) {
+            submitBtn.disabled = !(agree1.checked && agree2.checked);
+        }
+    }
+</script>
+
+<script>
+    // দুটি চেকবক্স চেক করার ফাংশন
+    function checkBoth() {
+        const agree1 = document.getElementById('finalAgree'); // আপনার আগের চেকবক্স আইডি
+        const agree2 = document.getElementById('termsAgree'); // নতুন এই চেকবক্স আইডি
+        const submitBtn = document.getElementById('submitBtn');
+        
+        // দুটিতেই টিক থাকলে তবেই বাটন সচল হবে
+        if(agree1 && agree2 && submitBtn) {
+            submitBtn.disabled = !(agree1.checked && agree2.checked);
+        }
+    }
+    
+    // নিশ্চিত করুন আপনার আগের চেকবক্সের কোডে onchange="checkBoth()" লিখা আছে
+</script>
+
+<script>
+    // আগের চেকবক্স এবং এই নতুন চেকবক্স দুটোই টিক দিলে তবেই বাটন কাজ করবে
+    function checkBoth() {
+        const agree1 = document.getElementById('finalAgree'); // আপনার আগের চেকবক্স আইডি
+        const agree2 = document.getElementById('termsAgree'); // নতুন এই চেকবক্স আইডি
+        const submitBtn = document.getElementById('submitBtn');
+        
+        // দুটিতেই টিক থাকলে বাটন চালু হবে
+        if(agree1.checked && agree2.checked) {
+            submitBtn.disabled = false;
+        } else {
+            submitBtn.disabled = true;
+        }
+    }
+    
+    // আপনার আগের চেকবক্সের অনচেঞ্জ ফাংশনটিও আপডেট করে দিন
+    document.getElementById('finalAgree').setAttribute("onchange", "checkBoth()");
+</script>
+        <h3>📝 আপনার তথ্য দিন</h3>
+        <form id="bookingForm" action="https://formspree.io/f/xykwongl" method="POST">
+            
+            <div class="form-group">
+                <label>আপনার পূর্ণ নাম: <span style="color:red;">*</span></label>
+                <input type="text" name="FullName" placeholder="যেমন: নিজের নাম লিখুন" required>
+            </div>
+
+            <div class="form-group">
+                <label>আপনার মোবাইল নম্বর: <span style="color:red;">*</span></label>
+                <input type="tel" name="MyPhone" placeholder="০১৭XXXXXXXX" required>
+            </div>
+
+            <div class="form-group">
+                <label>বাবা অথবা মায়ের নম্বর (জরুরি): <span style="color:red;">*</span></label>
+                <input type="tel" name="ParentPhone" placeholder="০১৯XXXXXXXX" required>
+            </div>
+
+            <div class="form-group">
+                <label>পেমেন্ট মাধ্যম <span class="optional-label">(ঐচ্ছিক - যারা অনলাইনে দিয়েছেন)</span>:</label>
+                <select name="PaymentMethod">
+                    <option value="Cash/Hand">ক্যাশ দেবেন / এখনো দেননি</option>
+                    <option value="Bkash">বিকাশ (Bkash)</option>
+                    <option value="Nagad">নগদ (Nagad)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>ট্রানজেকশন আইডি <span class="optional-label">(ঐচ্ছিক)</span>:</label>
+                <input type="text" name="TrxID" placeholder="Ex: AX56RT99">
+            </div>
+
+            <label class="checkbox-item">
+                <input type="checkbox" id="finalAgree">
+                <span>আমি উপরের সকল নিয়ম ও শর্তাবলী গুরুত্বের সাথে পড়েছি এবং মেনে চলতে বাধ্য থাকবো।</span>
+            </label>
+
+            <button type="submit" id="submitBtn" disabled>বুকিং নিশ্চিত করুন ✅</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    const checkbox = document.getElementById('finalAgree');
+    const submitBtn = document.getElementById('submitBtn');
+
+    checkbox.addEventListener('change', function() {
+        submitBtn.disabled = !this.checked;
+    });
+</script>
+<div id="success-msg" style="display:none; text-align:center; padding:25px; background:#e8f5e9; border:2px solid #2e7d32; border-radius:15px; margin-top:20px; font-family: 'Segoe UI', Arial, sans-serif;">
+    <h2 style="color:#2e7d32; margin-bottom:10px;">✅ অভিনন্দন!</h2>
+    <p style="font-size:18px; color:#333; line-height:1.5;">আপনাকে স্বাগতম শ্রীমঙ্গল ট্যুরে অংশগ্রহণ করার জন্য।</p>
+    <p style="color:#666;">আমরা খুব শীঘ্রই আপনার সাথে যোগাযোগ করবো।</p>
+</div>
+
+<script>
+  // ফর্মের আইডি ধরে স্ক্রিপ্ট কাজ করবে
+  const form = document.querySelector('form'); 
+  const successMsg = document.getElementById('success-msg');
+
+  form.onsubmit = async (e) => {
+    e.preventDefault(); // পেজ রিলোড বন্ধ করবে
+    
+    const formData = new FormData(form);
+    const response = await fetch(form.action, {
+      method: 'POST',
+      body: formData,
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (response.ok) {
+      form.style.display = 'none'; // ফর্মটি লুকিয়ে ফেলবে
+      successMsg.style.display = 'block'; // আপনার মেসেজটি দেখাবে
+      window.scrollTo(0, 0); // পেজের উপরে নিয়ে যাবে মেসেজ দেখানোর জন্য
+    } else {
+      alert("দুঃখিত, কোনো সমস্যা হয়েছে। আবার চেষ্টা করুন।");
+    }
+  };
+</script>
+</body>
+</html>
